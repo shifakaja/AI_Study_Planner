@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# SQLite database
+*.db
+*.sqlite3
+
+# API keys and secrets
+.env
+.streamlit/secrets.toml
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
